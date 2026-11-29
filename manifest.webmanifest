@@ -1,10 +1,10 @@
 {
-  "name": "Freedom SH — Affiliate OS",
+  "name": "Freedom SH — Enterprise CFO & Wealth OS",
   "short_name": "Freedom SH",
-  "description": "Trung tâm Điều hành Affiliate Bảo mật của anh Hà",
+  "description": "Hệ điều hành Tài chính Doanh nghiệp, Tài chính Cá nhân & SOP Đội nhóm",
   "start_url": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#f5f5f7",
   "theme_color": "#f5f5f7",
   "icons": [
