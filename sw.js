@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fsh-enterprise-v40';
+const CACHE_NAME = 'fsh-enterprise-v41';
 const SHELL = ['./', './manifest.webmanifest', './icon-192.png', './apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   self.skipWaiting();
